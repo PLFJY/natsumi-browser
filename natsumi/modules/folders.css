@@ -78,8 +78,11 @@ SOFTWARE.
       }
     }
 
-    .tabbrowser-tab {
+    > .tabbrowser-tab {
       margin-left: 15px !important;
+    }
+
+    .tabbrowser-tab {
       opacity: 1;
       min-height: var(--floorp-tab-min-height, 36px) !important;
       transition: min-height 0.2s ease, max-height 0.2s ease, opacity 0.2s ease !important;
